@@ -48,7 +48,7 @@ public class MainActivity extends AppCompatActivity {
     RelativeLayout loadingLayout;
 
 
-    private String API_KEY = "59d559265ac04796b2e6df4807091353";// Add your key
+    private String API_KEY = "add the key";// Add your key
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
